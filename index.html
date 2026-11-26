@@ -263,6 +263,13 @@ footer a{color:var(--gold-2);text-decoration:none}
   #sideProgress{top:22svh}
   .ov-stats{grid-template-columns:1fr 1fr;gap:16px 0}
   .ov-stats div:nth-child(3){border-left:0}
+  /* FIX 26 Nov — mobile text sat ON the 3D: every section was transparent,
+     so headings scrolled up over the fixed stage. Sections now sit on solid
+     cream, so text is never on the canvas; the 3D shows only through the
+     gaps between sections. Spacers shortened so those gaps stop looking
+     like big empty holes. */
+  section{background:var(--cream)}
+  .spacer{height:22vh}
 }
 </style>
 </head>
@@ -470,7 +477,6 @@ footer a{color:var(--gold-2);text-decoration:none}
     </div>
   </section>
 
-  <div class="spacer"></div>
   <div class="spacer"></div>
 
   <!-- AMENITIES -->
