@@ -270,6 +270,14 @@ footer a{color:var(--gold-2);text-decoration:none}
      like big empty holes. */
   section{background:var(--cream)}
   .spacer{height:22vh}
+  /* FIX 26 Nov (2) — user: 3D keeps its own place at the top of the page
+     and the writing slides UNDER it, never over it. The stage is fixed at
+     the top, so on mobile it sits ABOVE the scrolling content (z-index 3
+     vs main's 2); the vignette stays just above the stage. Mobile only:
+     on desktop the full-width Amenities/Contact sections must still render
+     over the side panel, so desktop keeps the old stacking. */
+  #stage{z-index:3}
+  #vignette{z-index:4}
 }
 </style>
 </head>
