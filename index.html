@@ -278,6 +278,10 @@ footer a{color:var(--gold-2);text-decoration:none}
      over the side panel, so desktop keeps the old stacking. */
   #stage{z-index:3}
   #vignette{z-index:4}
+  /* Scene controls belong ON the 3D panel, not floating over the writing:
+     park them on the stage's bottom edge (mobile only) so no heading,
+     button or stat ever slides under them. */
+  .scene-ui{top:calc(44svh - 56px);bottom:auto}
 }
 </style>
 </head>
